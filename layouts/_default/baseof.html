@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bg_BG">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:title" content="{{ .Title }} | {{ site.Title }}">
+    <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+    <link rel="stylesheet" href={{ "css/site.css" | relURL }}>
+    {{ if not .IsHome }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "Начало" "item" site.Home.Permalink) (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink)) | jsonify | safeJS }}</script>
+    {{ end }}
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="{{ "/" | relURL }}">Sonda Haskovo</a>
+      <nav aria-label="Основна навигация">
+        <a href="{{ "/ceni/" | relURL }}">Цени</a>
+        <a href="{{ "/prouchvane-za-voda/" | relURL }}">Проучване</a>
+        <a href="#zapitvane">Запитване</a>
+      </nav>
+    </header>
+    {{ block "main" . }}{{ end }}
+    <footer class="site-footer" id="zapitvane">
+      <div><p class="footer-title">Изпратете запитване</p><p>Опишете имота и населеното място. Формата е подготвена като интерфейс; изпращането още не е свързано с обработка на данни.</p></div>
+      <form class="lead-form" data-lead-form novalidate>
+        <label>Телефон <input type="tel" name="phone" inputmode="tel" autocomplete="tel" required></label>
+        <label>Населено място <input type="text" name="locality" autocomplete="address-level2" required></label>
+        <label>Име <input type="text" name="name" autocomplete="name"></label>
+        <label>Какво искате да обсъдите? <textarea name="message" rows="4"></textarea></label>
+        <label class="consent"><input type="checkbox" required> Съгласен/на съм данните ми да се използват за отговор на запитването.</label>
+        <button type="submit">Изпрати запитване</button><p class="form-status" aria-live="polite"></p>
+      </form>
+      <small><a href={{ "/politika-za-poveritelnost/" | relURL }}>Политика за поверителност</a></small>
+    </footer>
+    <a class="mobile-cta" href="#zapitvane">Запитване</a>
+    <script src={{ "js/site.js" | relURL }} defer></script>
+  </body>
+</html>

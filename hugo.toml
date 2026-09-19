@@ -2,4 +2,11 @@ baseURL = "https://sondahaskovo.com/"
 languageCode = "bg-bg"
 locale = "bg-bg"
 title = "Сондажи за вода в Хасково"
+enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Практична информация за сондажи за вода в Хасково: какво да подготвите, какво влияе на цената и какво може да покаже предварителното проучване."
+
+[outputs]
+  home = ["HTML", "RSS", "Sitemap"]
