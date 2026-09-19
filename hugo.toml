@@ -1,0 +1,5 @@
+baseURL = "https://sondahaskovo.com/"
+languageCode = "bg-bg"
+locale = "bg-bg"
+title = "Сондажи за вода в Хасково"
+disableKinds = ["taxonomy", "term"]
