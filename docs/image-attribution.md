@@ -12,13 +12,14 @@ The homepage uses two different local illustrative photographs. They are not rep
 - Licence: **CC BY 4.0**
 - Local derivatives: `static/images/water-well-hero-refresh.webp` and `static/images/water-well-hero-refresh.jpg`
 
-## Supporting image — borehole rotary rig in operation
+## Supporting image — close-up of bore-well drilling in progress
 
-- Wikimedia Commons page: https://commons.wikimedia.org/wiki/File:Borehole_Drilling_Rig_in_Operation_in_North_Yorkshire,_Nov_2012.jpg
-- Original file: https://upload.wikimedia.org/wikipedia/commons/d/dd/Borehole_Drilling_Rig_in_Operation_in_North_Yorkshire%2C_Nov_2012.jpg
-- Description on source: borehole rotary drilling rig in operation at a drilling site in North Yorkshire
-- Creator: JonathanM17
-- Licence: **CC BY 3.0**
-- Local derivatives: `static/images/water-well-worksite-refresh.webp` and `static/images/water-well-worksite-refresh.jpg`
+- Wikimedia Commons page: https://commons.wikimedia.org/wiki/File:Bore_well_drilling_in_process.jpg
+- Original file: https://upload.wikimedia.org/wikipedia/commons/f/f4/Bore_well_drilling_in_process.jpg
+- Description on source: bore-well drilling in process
+- Creator: Savvywriter
+- Licence: **CC BY-SA 4.0**
+- Local derivatives: `static/images/water-well-worksite-neutral.webp` and `static/images/water-well-worksite-neutral.jpg`
+- Selection note: the close work-area composition shows drilling hardware only; it contains no visible registration plate, flag, or location-identifying marker.
 
 Both sources are distinct original photographs. The local JPEG and WebP derivatives were resized and compressed for website delivery.
