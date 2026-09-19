@@ -19,22 +19,22 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="{{ "/" | relURL }}">Sonda Haskovo</a>
+      <a class="brand" href="{{ "/" | relURL }}">Сонда Хасково</a>
       <nav aria-label="Основна навигация">
         <a href="{{ "/ceni/" | relURL }}">Цени</a>
-        <a href="{{ "/prouchvane-za-voda/" | relURL }}">Проучване</a>
+        <a href="tel:+359898469626">0898 469 626</a>
         <a href="#zapitvane">Запитване</a>
       </nav>
     </header>
     {{ block "main" . }}{{ end }}
     <footer class="site-footer" id="zapitvane">
-      <div><p class="footer-title">Изпратете запитване</p><p>Опишете имота и населеното място. Формата е подготвена като интерфейс; изпращането още не е свързано с обработка на данни.</p></div>
+      <div><p class="footer-title">Изпратете запитване</p><p>Опишете имота и населеното място. Ще получите отговор по посочения телефон.</p><p><a href="tel:+359898469626">0898 469 626</a></p></div>
       <form class="lead-form" data-lead-form novalidate>
         <label>Телефон <input type="tel" name="phone" inputmode="tel" autocomplete="tel" required></label>
         <label>Населено място <input type="text" name="locality" autocomplete="address-level2" required></label>
         <label>Име <input type="text" name="name" autocomplete="name"></label>
-        <label>Какво искате да обсъдите? <textarea name="message" rows="4"></textarea></label>
-        <label class="consent"><input type="checkbox" required> Съгласен/на съм данните ми да се използват за отговор на запитването.</label>
+        <label>Кратко описание / Какво искате да направите? <textarea name="message" rows="4"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" required> Съгласен/на съм данните ми да се използват за отговор на запитването.</label>
         <button type="submit">Изпрати запитване</button><p class="form-status" aria-live="polite"></p>
       </form>
       <small><a href={{ "/politika-za-poveritelnost/" | relURL }}>Политика за поверителност</a></small>

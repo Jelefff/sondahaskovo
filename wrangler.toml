@@ -1,0 +1,7 @@
+name = "sondahaskovo"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-09-19"
+[[d1_databases]]
+binding = "LEAD_LEDGER"
+database_name = "sonda-haskovo-lead-ledger"
+database_id = "a2710454-2680-4b71-a4bc-2a3d7da5b347"
