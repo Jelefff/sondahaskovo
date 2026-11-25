@@ -1,12 +1,13 @@
 baseURL = "https://sondahaskovo.com/"
-languageCode = "bg-bg"
 locale = "bg-bg"
 title = "Сондажи за вода в Хасково"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Практична информация за сондажи за вода в Хасково: какво да подготвите, какво влияе на цената и какво може да покаже предварителното проучване."
+  description = "Практична информация за пробиване на сондажи за вода в Хасково и областта: какво да подготвите и какво влияе върху изпълнението."
+  phone_display = "0898 469 626"
+  phone_e164 = "+359898469626"
 
 [outputs]
   home = ["HTML", "RSS", "Sitemap"]
