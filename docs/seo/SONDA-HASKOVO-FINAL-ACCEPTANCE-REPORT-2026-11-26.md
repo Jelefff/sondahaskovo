@@ -18,7 +18,13 @@
 
 ## Git delivery
 
-Final acceptance report commit: `d5e66dd8230e862a363b26b3cd513ac5e8e7625b`.
+Final acceptance report commit: `d2446fbc8aa5f5029d0abc21b38e75a1193a0123`.
+
+The final Git-connected preview deployment for that commit is:
+
+- immutable URL: `https://0c3ebbcf.sondahaskovo.pages.dev`
+- deployment ID: `0c3ebbcf-ed5e-4c8d-b42a-125e6f2bce6f`
+- Cloudflare build log: `https://dash.cloudflare.com/7b0fa9b5aa3433d434db831edd22f571/pages/view/sondahaskovo/0c3ebbcf-ed5e-4c8d-b42a-125e6f2bce6f`
 
 The final code commit before the report was `d2e688a` (`protect local hero content above overlay`).
 
