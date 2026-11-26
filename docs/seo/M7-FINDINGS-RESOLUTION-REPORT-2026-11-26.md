@@ -90,5 +90,14 @@ The GSC sitemap record appears stale relative to the current 13-URL sitemap. No 
 - Template defect runs: 0
 - Hero CTA failures: 0
 - Internal-page BreadcrumbList checks: PASS
-- Existing API validation: to be verified on the Git preview
-- Production: unchanged
+- Git-connected Cloudflare preview: PASS
+- Immutable preview: `https://f824d5fc.sondahaskovo.pages.dev`
+- Deployment ID: `f824d5fc-ad3d-4a05-a0b1-c3e8ef6c1537`
+- Source commit: `2c34525043364cd47c3440e2b45c70163ef72584`
+- Environment: `preview`; branch: `m7-findings-resolution`
+- Build: Hugo 0.147.7, 18 pages, `pages_build_output_dir: public`
+- Functions: found and compiled; `uses_functions: true`
+- Preview HTTP: homepage, sitemap, robots, `/ceni/` and privacy all 200 with `X-Robots-Tag: noindex`
+- Preview browser QA: all 13 URLs, CTA hierarchy 0 failures, BreadcrumbList 0 failures; critical Hero images visually reviewed at mobile and desktop
+- Invalid-only `/api/lead` POST: HTTP 400; no valid lead submitted
+- Production: unchanged; no production deployment, DNS, D1 mutation, Telegram test or GSC mutation
