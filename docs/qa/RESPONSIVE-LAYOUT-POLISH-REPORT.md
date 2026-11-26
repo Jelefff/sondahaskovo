@@ -40,6 +40,18 @@ All 13 intended sitemap URLs were preserved in the local Hugo build; the sitemap
 - Stambolovo before/after: mobile 390px and desktop 1440px.
 - Representative final screenshots: homepage, Dimitrovgrad, Mineralni Bani and Topolovgrad at 390px and 1440px.
 
+## Git-connected preview verification
+
+- Feature commit: `011a6b89f9e9631d83cd6a27720ef38b9bd8de5c`
+- Immutable preview: `https://67765220.sondahaskovo.pages.dev`
+- Cloudflare deployment ID: `67765220-e8ff-4c33-8f9b-d70a9e5ca832`
+- Source commit match: PASS
+- Cloudflare stages `queued`, `initialize`, `clone_repo`, `build`, `deploy`: PASS
+- Hugo `0.147.7`, output `public`, Functions directory, Worker compilation: PASS
+- `uses_functions = true`: PASS
+- Preview `X-Robots-Tag: noindex`: PASS
+- Preview browser checks: 26 rendered runs across all 13 pages at 390px and 1440px; zero containment/scroll failures; canonical and telephone-link checks passed.
+
 ## Human approval gate
 
 The CSS refinement is technically verified but is **not** marked as the permanent approved reusable visual standard until human visual approval.
