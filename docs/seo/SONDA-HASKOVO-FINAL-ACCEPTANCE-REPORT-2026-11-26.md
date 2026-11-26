@@ -18,13 +18,12 @@
 
 ## Git delivery
 
-Final acceptance report commit: `d2446fbc8aa5f5029d0abc21b38e75a1193a0123`.
+The final acceptance evidence was generated from code commit `d2446fbc8aa5f5029d0abc21b38e75a1193a0123`. The documentation-only follow-up commit contains this report. The verified immutable Git preview was:
 
-The final Git-connected preview deployment for that commit is:
-
-- immutable URL: `https://0c3ebbcf.sondahaskovo.pages.dev`
-- deployment ID: `0c3ebbcf-ed5e-4c8d-b42a-125e6f2bce6f`
-- Cloudflare build log: `https://dash.cloudflare.com/7b0fa9b5aa3433d434db831edd22f571/pages/view/sondahaskovo/0c3ebbcf-ed5e-4c8d-b42a-125e6f2bce6f`
+- immutable URL: `https://b6214766.sondahaskovo.pages.dev`
+- deployment ID: `b6214766-e151-445f-843c-db784affe147`
+- source commit: `0fbb0e86c8030aa108eeb180d72634d5f41a5b53`
+- Cloudflare build log: `https://dash.cloudflare.com/7b0fa9b5aa3433d434db831edd22f571/pages/view/sondahaskovo/b6214766-e151-445f-843c-db784affe147`
 
 The final code commit before the report was `d2e688a` (`protect local hero content above overlay`).
 
