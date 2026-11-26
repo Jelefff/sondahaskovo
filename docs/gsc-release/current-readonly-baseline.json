@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-11-26T15:36:13.067802+00:00",
+  "property": "sc-domain:sondahaskovo.com",
+  "settled_end": "2026-11-23",
+  "window": {
+    "current_start": "2026-10-27",
+    "current_end": "2026-11-23",
+    "previous_start": "2026-09-29",
+    "previous_end": "2026-10-26"
+  },
+  "accessible_properties": [
+    "https://giabanaki.gr/",
+    "https://sondaburgas.com/",
+    "sc-domain:sondayambol.com",
+    "sc-domain:sondahaskovo.com",
+    "sc-domain:sondaburgas.com",
+    "sc-domain:sondapleven.com",
+    "https://sondayambol.com/",
+    "sc-domain:blastburgas.com"
+  ],
+  "property_access": {
+    "siteUrl": "sc-domain:sondahaskovo.com",
+    "permissionLevel": "siteFullUser"
+  },
+  "current_aggregate": [
+    {
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 10.818181818181818
+    }
+  ],
+  "previous_aggregate": [
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.3333333333333335
+    }
+  ],
+  "current_pages": [
+    {
+      "keys": [
+        "https://sondahaskovo.com/"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 11.88888888888889
+    },
+    {
+      "keys": [
+        "https://sondahaskovo.com/ceni/"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 15.142857142857142
+    },
+    {
+      "keys": [
+        "https://sondahaskovo.com/politika-za-poveritelnost/"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 16.5
+    }
+  ],
+  "current_queries": [
+    {
+      "keys": [
+        "сондажи за вода хасково"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
+    }
+  ],
+  "sitemaps": [
+    {
+      "path": "https://sondahaskovo.com/sitemap.xml",
+      "lastSubmitted": "2026-09-21T06:42:45.851Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2026-11-22T20:25:46.937Z",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "3",
+          "indexed": "0"
+        }
+      ]
+    }
+  ],
+  "inspection": {
+    "inspectionResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:sondahaskovo.com&id=L9Cs03zVgg_DDfpnHV1q1g&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-19T01:09:08Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://sondahaskovo.com/",
+        "userCanonical": "https://sondahaskovo.com/",
+        "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+        "verdict": "VERDICT_UNSPECIFIED"
+      }
+    }
+  }
+}
