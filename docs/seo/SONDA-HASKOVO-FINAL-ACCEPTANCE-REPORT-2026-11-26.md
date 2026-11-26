@@ -18,19 +18,9 @@
 
 ## Git delivery
 
-Final implementation commit after acceptance fixes:
+Final acceptance report commit: `d5e66dd8230e862a363b26b3cd513ac5e8e7625b`.
 
-```text
-[recorded in the final delivery commit]
-```
-
-The branch was pushed successfully to GitHub:
-
-```text
-origin/redesign-rnr-v2-haskovo
-```
-
-The last code commit before this report was `d2e688a` (`protect local hero content above overlay`). The final report/screenshots commit is the commit containing this file and the acceptance screenshots.
+The final code commit before the report was `d2e688a` (`protect local hero content above overlay`).
 
 No changes were pushed to `main`.
 
