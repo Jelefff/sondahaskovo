@@ -1,6 +1,5 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{{ .Site.Home.Permalink }}</loc></url>
-  {{ with .Site.GetPage "/ceni" }}<url><loc>{{ .Permalink }}</loc></url>{{ end }}
-  {{ with .Site.GetPage "/politika-za-poveritelnost" }}<url><loc>{{ .Permalink }}</loc></url>{{ end }}
+  {{ range .Site.RegularPages }}<url><loc>{{ .Permalink }}</loc></url>{{ end }}
 </urlset>
